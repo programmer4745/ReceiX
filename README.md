@@ -10,7 +10,6 @@ ReceivX is a full-stack financial technology application built from the ground u
 
 - **Live Production URL:** [https://receivx.vercel.app](https://receivx.vercel.app)
 - **API Health Endpoint:** [https://receivx.vercel.app/api/health](https://receivx.vercel.app/api/health)
-- **GitHub Repository:** [https://github.com/atharvanavgire10/receivx](https://github.com/atharvanavgire10/receivx)
 - **Architecture Overview:** [https://receivx.vercel.app/architecture](https://receivx.vercel.app/architecture)
 
 ---
